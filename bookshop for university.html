@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kca univrsity bookshop</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f8f9fa; }
+    header { background-color: #00ad56; color: white; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; }
+    header h1 { margin: 0; font-size: 24px; }
+    nav a { color: white; margin: 0 10px; text-decoration: none; font-weight: bold; }
+    .banner { background-color: #e9ecef; text-align: center; padding: 40px 0; }
+    footer { background-color: #00ad56; color: white; text-align: center; padding: 15px 0; margin-top: 40px; }
+    .banner h2 { color:#00ad56 ; }
+    .container { width: 90%; margin: 30px auto; }
+    .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+    .product { background: white; border: 1px solid #ddd; border-radius: 10px; padding: 15px; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    .product img { width: 100%; border-radius: 8px; }
+    .product h3 { font-size: 18px; color: #333; }
+    .product p { margin: 5px 0; }
+    footer { background-color: #00ad56; color: white; text-align: center; padding: 15px 0; margin-top: 40px; }
+    footer { background-color: #00ad56; color: white; text-align: center; padding: 15px 0; margin-top: 40px; }
+    .btn { background-color:#00ad56 ; color: rgb(255, 255, 255); padding: 10px 15px; border: none; border-radius: 5px; cursor: pointer; }
+    .btn:hover { background-color: #008026; }
+    footer { background-color: #00ad56; color: white; text-align: center; padding: 15px 0; margin-top: 40px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Kca university Bookshop</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="#cart">Cart</a>
+    </nav>
+  </header>
+
+  <section class="banner">
+    <h2>Welcome to Kcau Bookshop</h2>
+    <p>Find your textbooks, stationery, and course materials easily</p>
+    <button class="btn">Shop Now</button>
+  </section>
+
+  <section id="shop" class="container">
+    <h2>Featured Books</h2>
+    <div class="products">
+      <div class="product">
+        <img src="c:\Users\me\Pictures\Saved Pictures\cpa eaxam.webp" alt="Book 1">
+        <h3>CPA Exams For Dummies</h3>
+        <p>Author: Kenneth W.Boyd</p>
+        <p>Price: KSh 3500</p>
+        <button class="btn">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="c:\Users\me\Pictures\Saved Pictures\introduction to business.webp" alt="Book 2">
+        <h3>Introduction To Business</h3>
+        <p>Author: </p>
+        <p>Price: KSh 1800</p>
+        <button class="btn">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="c:\Users\me\Pictures\Saved Pictures\introdtion to programming.jpeg" alt="Book 3">
+        <h3>Introduction To Programming</h3>
+        <p>Author: Nick Samoylov</p>
+        <p>Price: KSh 2000</p>
+        <button class="btn">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="checkout" class="container">
+    <h2>Checkout</h2>
+    <form>
+      <label>Full Name:</label><br>
+      <input type="text" placeholder="Enter your name" required><br><br>
+      <label>Delivery Address:</label><br>
+      <input type="text" placeholder="Enter your address" required><br><br>
+      <label>Payment Method:</label><br>
+      <select required>
+        <option value="mpesa">M-Pesa</option>
+        <option value="paypal">PayPal</option>
+        <option value="card">Credit/Debit Card</option>
+      </select><br><br>
+      <button class="btn" type="submit">Confirm Payment</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>2025 kca university Bookshop | Designed for E-Commerce assignment</p>
+  </footer>
+</body>
+</html>
